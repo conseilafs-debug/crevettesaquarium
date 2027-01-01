@@ -127,6 +127,8 @@ p,ul,ol{margin:0 0 1em}
   .article-grid.with-toc .prose{grid-column:1;grid-row:1}
 }
 .prose{max-width:74ch}
+.article-figure{margin:1.5rem 0}
+.article-figure img{display:block;width:100%;height:auto;border-radius:var(--radius)}
 .prose h2{margin-top:2.2em;padding-top:.3em;border-top:1px solid var(--line)}
 .prose h2:first-child{margin-top:.4em;border-top:0}
 .prose li{margin-bottom:.35em}

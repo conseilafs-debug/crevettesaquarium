@@ -105,6 +105,17 @@ export const productCategories = {
     ],
     items: [],
   },
+  osmoseur: {
+    label: 'Osmoseurs pour aquarium',
+    q: 'osmoseur aquarium osmose inverse membrane préfiltre',
+    criteria: [
+      'Débit utile et pression de fonctionnement documentés dans la notice du fabricant.',
+      'Préfiltration adaptée à l’eau de conduite et pièces de rechange disponibles.',
+      'Ratio de rejet annoncé dans des conditions de mesure identifiables.',
+      'Raccordement compatible avec votre installation et procédure de mise en service claire.',
+    ],
+    items: [],
+  },
   tds: {
     label: 'TDS-mètres',
     q: 'TDS mètre testeur eau',

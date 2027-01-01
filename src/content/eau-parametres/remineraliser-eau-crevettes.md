@@ -5,7 +5,7 @@ title: Reminéraliser l’eau pour crevettes
 seo: Reminéraliser l’eau osmosée pour crevettes
 desc: Pourquoi et comment reminéraliser une eau osmosée pour des crevettes.
 quick: L’osmose donne une eau quasi sans minéraux. Utilisez un reminéralisant adapté à votre espèce et mesurez GH, KH et TDS.
-related: eau-du-robinet-ou-eau-osmosee, parametres-caridina, remineralisants-crevettes
+related: eau-du-robinet-ou-eau-osmosee, parametres-caridina, remineralisants-crevettes, osmoseur-aquarium-crevettes
 products: remineralisant
 ---
 
@@ -17,6 +17,8 @@ products: remineralisant
 4. Laissez reposer avant utilisation.
 
 Voir [remineralisants](/remineralisants-crevettes/).
+
+Si vous préparez votre eau vous-même, consultez aussi [quel osmoseur choisir pour un aquarium à crevettes](/osmoseur-aquarium-crevettes/).
 
 ## FAQ
 

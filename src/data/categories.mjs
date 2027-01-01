@@ -117,5 +117,6 @@ export const equipment = [
   { name: 'Épuisettes', slug: 'epuisette-crevettes' },
   { name: 'Tuyaux et siphons', slug: 'siphon-tuyau-changement-eau' },
   { name: 'Accessoires d’acclimatation', slug: 'kit-acclimatation-crevettes' },
+  { name: 'Osmoseurs', slug: 'osmoseur-aquarium-crevettes' },
   { name: 'Reminéralisants', slug: 'remineralisants-crevettes' },
 ];

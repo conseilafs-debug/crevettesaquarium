@@ -1,5 +1,5 @@
 // Mini-parseur Markdown sans dépendance, limité aux besoins éditoriaux du site.
-// Supporté : ## ###, paragraphes, listes, tableaux, citations, **gras**, *italique*, `code`, [lien](url),
+// Supporté : ## ###, paragraphes, listes, tableaux, citations, **gras**, *italique*, `code`, [lien](url), ![alt](/images/illustration.svg),
 // encadrés (:::tip / :::warning / :::mistake / :::note), bloc produits (@@products clé1 clé2),
 // section FAQ (## FAQ puis ### question + réponse).
 
@@ -51,7 +51,8 @@ export function inline(src, ctx = {}) {
 
 const CALLOUTS = { tip: 'Conseil', warning: 'Attention', mistake: 'Erreur à éviter', note: 'À savoir' };
 
-const isSpecial = (l) => /^(#{2,3}\s|:::|@@|\||[-*]\s|\d+\.\s|>\s?|---+\s*$)/.test(l);
+const imageLine = /^!\[([^\]]+)\]\((\/images\/[a-zA-Z0-9_/-]+\.svg)\)\s*$/;
+const isSpecial = (l) => imageLine.test(l) || /^(#{2,3}\s|:::|@@|\||[-*]\s|\d+\.\s|>\s?|---+\s*$)/.test(l);
 
 export function parseMarkdown(src, ctx = {}) {
   const lines = String(src).replace(/\r/g, '').split('\n');
@@ -131,6 +132,13 @@ export function parseMarkdown(src, ctx = {}) {
     if ((m = line.match(/^@@products\s+(.+)$/))) {
       if (ctx.products) html.push(ctx.products(m[1].split(/[,\s]+/).filter(Boolean)));
       ctx.productsInserted = true;
+      i++;
+      continue;
+    }
+
+    // Illustrations locales SVG (texte alternatif obligatoire, chemin local uniquement)
+    if ((m = line.match(imageLine))) {
+      html.push(`<figure class="article-figure"><img src="${esc(m[2])}" alt="${esc(m[1])}" loading="lazy" decoding="async"></figure>`);
       i++;
       continue;
     }

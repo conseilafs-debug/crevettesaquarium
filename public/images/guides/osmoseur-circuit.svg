@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" role="img" aria-labelledby="titre desc">
+<title id="titre">Trajet de l’eau dans un osmoseur</title><desc id="desc">L'eau du robinet passe par les préfiltres puis la membrane. Celle-ci dirige l'eau osmosée vers un récipient propre et l'eau de rejet vers une autre sortie.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#167c82"/></marker><marker id="reject" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#a66c3a"/></marker></defs>
+<rect width="800" height="540" rx="24" fill="#ecf7f5"/>
+<g font-family="system-ui, sans-serif" fill="#184e52">
+<text x="400" y="46" font-size="29" font-weight="800" text-anchor="middle">Le parcours de l’eau</text><text x="400" y="77" font-size="16" text-anchor="middle" fill="#3c6870">Schéma de principe d'un osmoseur d’aquarium</text>
+<rect x="30" y="120" width="190" height="160" rx="18" fill="#fff" stroke="#bfdad6" stroke-width="2"/>
+<path d="M88 159h59v-17h20v42h-30v-10H88z" fill="#d2e0e0" stroke="#468a8c" stroke-width="4" stroke-linejoin="round"/><path d="M127 181c13 20-8 26-10 12-1-4 4-9 10-12z" fill="#35a8ae"/>
+<text x="125" y="231" font-size="21" font-weight="700" text-anchor="middle">Eau du robinet</text><text x="125" y="253" font-size="14" text-anchor="middle">Sous pression</text>
+<rect x="275" y="120" width="200" height="160" rx="18" fill="#fff" stroke="#bfdad6" stroke-width="2"/>
+<rect x="326" y="146" width="42" height="63" rx="7" fill="#d8e6e3" stroke="#418183" stroke-width="3"/><rect x="384" y="146" width="42" height="63" rx="7" fill="#704d3b" opacity=".8" stroke="#418183" stroke-width="3"/><path d="M332 160h30m-30 12h30m-30 12h30" stroke="#418183" stroke-width="2"/><circle cx="397" cy="164" r="3" fill="#deba8b"/><circle cx="411" cy="178" r="3" fill="#deba8b"/><circle cx="398" cy="191" r="3" fill="#deba8b"/>
+<text x="375" y="231" font-size="21" font-weight="700" text-anchor="middle">Préfiltres</text><text x="375" y="253" font-size="14" text-anchor="middle">Selon le système</text>
+<rect x="530" y="120" width="240" height="160" rx="18" fill="#fff" stroke="#bfdad6" stroke-width="2"/>
+<rect x="583" y="151" width="134" height="56" rx="28" fill="#d7f0ed" stroke="#418183" stroke-width="3"/><path d="M660 151v56m-13-52v48m-13-47v46" stroke="#418183" stroke-width="2.5"/><path d="M594 180h26m50 0h34" stroke="#167c82" stroke-width="3" stroke-linecap="round"/>
+<text x="650" y="231" font-size="21" font-weight="700" text-anchor="middle">Membrane</text><text x="650" y="253" font-size="14" text-anchor="middle">Deux flux séparés</text>
+<path d="M222 196H266m212 0h43" fill="none" stroke="#167c82" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M650 280v30H202v30" fill="none" stroke="#167c82" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M650 280v60" fill="none" stroke="#a66c3a" stroke-width="4" marker-end="url(#reject)"/>
+<rect x="30" y="350" width="345" height="128" rx="18" fill="#d1efeb" stroke="#75b9b2" stroke-width="2"/><path d="M55 378h55l-5 75H60z" fill="#f3fffd" stroke="#167c82" stroke-width="3"/><path d="M58 407q13-8 25 0t24 0l-3 43H61Z" fill="#6ec7c8"/>
+<text x="129" y="400" font-size="22" font-weight="800">Eau osmosée</text><text x="129" y="429" font-size="15">À contrôler et préparer</text><text x="129" y="450" font-size="15">avant usage dans le bac.</text>
+<rect x="425" y="350" width="345" height="128" rx="18" fill="#f8eadc" stroke="#d7ad87" stroke-width="2"/><path d="M451 378h55l-5 75h-45z" fill="#fffbf6" stroke="#a66c3a" stroke-width="3"/><path d="M454 407q13-8 25 0t24 0l-3 43h-43z" fill="#c6a37d"/>
+<text x="520" y="400" font-size="22" font-weight="800" fill="#805131">Eau de rejet</text><text x="520" y="429" font-size="15" fill="#805131">Flux plus concentré,</text><text x="520" y="450" font-size="15" fill="#805131">à collecter séparément.</text>
+<text x="400" y="510" font-size="14" fill="#3c6870" text-anchor="middle">Illustration pédagogique · Crevettes Aquarium</text>
+</g></svg>

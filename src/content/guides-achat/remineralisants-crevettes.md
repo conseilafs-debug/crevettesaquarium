@@ -5,7 +5,7 @@ title: Remineralisants pour crevettes
 seo: Remineralisants pour crevettes : critères de choix
 desc: Comment choisir : composition, mode d’emploi, résultat sur gh/kh.
 quick: Un reminéralisant adapté à votre espèce permet d’obtenir un GH et un KH cibles à partir d’eau osmosée.
-related: remineraliser-eau-crevettes, parametres-caridina
+related: remineraliser-eau-crevettes, parametres-caridina, osmoseur-aquarium-crevettes
 products: remineralisant
 ---
 
@@ -32,6 +32,8 @@ Comparez plusieurs modèles sur Amazon.fr et vérifiez toujours les caractérist
 ## Conclusion
 
 Choisissez selon votre espèce, votre volume et votre eau. Voir aussi [matériel](/materiel-aquarium-crevettes/).
+
+Si vous préparez votre eau vous-même, consultez aussi [quel osmoseur choisir pour un aquarium à crevettes](/osmoseur-aquarium-crevettes/).
 
 ## FAQ
 
